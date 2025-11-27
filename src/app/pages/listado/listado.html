@@ -1,6 +1,6 @@
 <h2 class="titulo">Programas</h2>
 
-<table class="tabla">
+<table class="tabla" border="1">
   <thead>
     <tr>
       <th>ID</th>
@@ -17,10 +17,10 @@
     <tr *ngFor="let programa of programas">
       <td>{{programa.id }}</td>
       <td>
-        <img class="foto" src="https://www.tvmaze.com/shows/39235/a-confession{{ programa.portrait_path }}" alt="programa">
+        <img class="url" src="/search/shows?q=:query{{ programa.portrait_path }}" alt="programa">
       </td>
-      <td>{{ programa.name }}</td>
-      <td>{{ programa.age }}</td>
+      <td>{{ programa.titulo}}</td>
+      <td>{{ programa.genero }}</td>
       <td><button (click)="verDescripcion(programa)">Ver Descripción</button></td>
 
     </tr>

@@ -1,28 +1,14 @@
-<h2 class="titulo">Programas</h2>
+<div class="contenedor">
+  <header>
+    <p>Angélica Panamá</p>
+  </header>
 
-<table class="tabla" border="1">
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Foto</th>
-      <th>Titulo</th>
-      <th>Genero</th>
-      <th>Descipción</th>
-      <th><button (click)="anteriorPagina()">Atras</button></th>
-      <th><button (click)="siguientePagina()">Adelante</button></th>
-    </tr>
-  </thead>
 
-  <tbody>
-    <tr *ngFor="let programa of programas">
-      <td>{{programa.id }}</td>
-      <td>
-        <img class="url" src="/search/shows?q=:query{{ programa.portrait_path }}" alt="programa">
-      </td>
-      <td>{{ programa.name }}</td>
-      <td>{{ programa.age }}</td>
-      <td><button (click)="verDescripcion(programa)">Ver Descripción</button></td>
+  <nav class="menu">
+    <a routerLink="/Inicio" routerLinkActive="active">Listado</a>
+  </nav>
 
-    </tr>
-  </tbody>
-</table>
+  <main class="contenido">
+    <router-outlet></router-outlet>
+  </main>
+</div>

@@ -11,13 +11,13 @@ export class GestionApi {
   constructor(private http: HttpClient) {}
 
   getprogramas(pag:Number=1) {
-    return this.http.get<any>(this.urlBase + `/characters?page=${pag}`).pipe(
+    return this.http.get<any>(this.urlBase + `/search=${pag}`).pipe(
       map((resp: any) => {
         return {
           ...resp,
           results: resp.results.map((p: any) => ({
             ...p,
-            image: 'https://cdn.thesimpsonsapi.com/api/' + p.portrait_path
+            image: 'https://static.tvmaze.com/uploads/images/' + p.portrait_path
           }))
         };
       })

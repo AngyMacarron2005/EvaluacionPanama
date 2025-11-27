@@ -5,7 +5,7 @@ import { CommonModule, NgForOf } from '@angular/common';
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterModule, NgForOf],
+  imports: [RouterModule],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
@@ -26,7 +26,7 @@ export class App {
         });
       }
       verDescripcion(programas: any) {
-      const url = 'https://api.tvmaze.com/search/shows?q=a' + programas.portrait_path;
+      const url = 'https://www.tvmaze.com/api' + programas.portrait_path;
       window.open(url, '_blank');
     }
     siguientePagina() {
