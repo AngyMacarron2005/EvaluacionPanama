@@ -1,3 +1,13 @@
 import { Routes } from '@angular/router';
 
-export const routes: Routes = [];
+import { Listado } from './pages/listado/listado';
+
+
+export const routes: Routes = [
+  { path: '', redirectTo: 'Inicio', pathMatch: 'full' },
+  { path: 'Inicio', component: Formulario },
+  { path: 'producto/listado', component:Listado },
+
+  
+
+];
